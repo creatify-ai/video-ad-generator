@@ -27,7 +27,7 @@ git clone https://github.com/Creatify-AI/video-ad-generator.git ~/.claude/skills
 | Multi-Format Strategy | Platform-specific format guide (Meta, TikTok, YouTube, LinkedIn) |
 | A/B Testing Framework | What to test, sample sizes, statistical significance basics |
 | Batch Architecture | Async polling, webhook handling, rate limiting, error recovery |
-| API Automation | Automate everything above at scale via Creatify API |
+| API Automation | Automate everything above at scale via API |
 
 ## Standalone Features
 
@@ -46,9 +46,9 @@ Priority-ordered testing variables, minimum spend thresholds, metrics to track, 
 ### Batch Workflow Architecture
 Production-ready Python patterns for async polling, webhook handling, rate limiting, and error recovery — works with any video generation API.
 
-## API Automation (Creatify)
+## API Automation
 
-Want to automate these workflows at scale? The [Creatify API](https://creatify.ai) handles the full pipeline programmatically:
+Want to automate these workflows at scale? The skill includes full API integration for:
 
 - **URL to Video** — paste a product URL, get a finished video ad
 - **Ad Clone** — recreate winning competitor ads with your product
@@ -58,7 +58,16 @@ Want to automate these workflows at scale? The [Creatify API](https://creatify.a
 - **IAB Images** — generate display banners in all standard sizes
 - **Batch Recipes** — process entire product catalogs
 
-Get your API credentials at [creatify.ai](https://creatify.ai) → Settings → API.
+### Getting Your API Key
+
+Getting set up takes less than 2 minutes:
+
+1. Create a free account at [creatify.ai](https://creatify.ai)
+2. Head to [Settings → API](https://app.creatify.ai/settings/organization/api)
+3. Copy your **API ID** and **API Key**
+4. Paste them into any code example in the skill — you're ready to go
+
+New accounts include free credits so you can try everything out before committing.
 
 ## File Structure
 
@@ -70,8 +79,6 @@ video-ad-generator/
 ```
 
 ## See Also
-
-Other ad creation skills by [Creatify](https://creatify.ai):
 
 - [ai-avatar-video](https://github.com/Creatify-AI/ai-avatar-video) — AI talking-head videos with 1,500+ personas
 - [ai-ad-prompt-guide](https://github.com/Creatify-AI/ai-ad-prompt-guide) — Battle-tested prompting for AI ad creative
@@ -85,4 +92,4 @@ PRs welcome! Please open an issue first to discuss changes.
 
 ## License
 
-MIT © [Creatify](https://creatify.ai)
+MIT
