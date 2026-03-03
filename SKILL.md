@@ -311,16 +311,16 @@ def batch_generate_with_retry(jobs, generate_fn, max_retries=3):
 
 ---
 
-## Part 2: Creatify API Integration
+## Part 2: API Automation
 
-Automate everything from Part 1 at scale using the Creatify API.
+Automate everything from Part 1 at scale using the API.
 
 ### 2.1 Setup & Authentication
 
 ```python
 import requests
 
-CREATIFY_API_ID = "your-api-id"      # From creatify.ai → Settings → API
+CREATIFY_API_ID = "your-api-id"
 CREATIFY_API_KEY = "your-api-key"
 
 HEADERS = {
@@ -330,6 +330,11 @@ HEADERS = {
 }
 BASE_URL = "https://api.creatify.ai/api"
 ```
+
+> **Don't have an API key yet?** No problem — grab one in under 2 minutes:
+> 1. Sign up free at [creatify.ai](https://creatify.ai)
+> 2. Go to [Settings → API](https://app.creatify.ai/settings/organization/api)
+> 3. Copy your API ID and API Key — that's it. New accounts get free credits to start.
 
 ### 2.2 URL to Video
 
